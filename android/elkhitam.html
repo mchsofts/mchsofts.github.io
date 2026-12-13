@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Khitam | MCH SOFTS</title>
+<meta name="description" content="Lisez et écoutez le Coran, suivez votre lecture et consultez les horaires de prière avec El Khitam, 100 % gratuit et sans publicité.">
+<link rel="canonical" href="https://mchsofts.com/android/elkhitam.html">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MCH SOFTS">
+<meta property="og:title" content="El Khitam">
+<meta property="og:description" content="Lisez et écoutez le Coran, suivez votre lecture et consultez les horaires de prière avec El Khitam, 100 % gratuit et sans publicité.">
+<meta property="og:url" content="https://mchsofts.com/android/elkhitam.html">
+<meta property="og:image" content="https://mchsofts.com/assets/images/elkhitam-icon.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/images/elkhitam-icon.png" type="image/png">
+<style data-site-design>
+ *{margin:0;padding:0;box-sizing:border-box} :root{ --ink:#0a1c2f; --ink-2:#143e58; --ink-3:#2c5a7a; --gold:#e2a03c; --gold-2:#f4c542; --gold-3:#f3b33d; --blue:#155d9e; --blue-2:#0c497e; --paper:#f8fafc; --line:#e0e8ee; --radius:2.5rem; --shadow-lg:0 30px 60px -30px rgba(10,28,47,.35), 0 8px 24px -18px rgba(10,28,47,.2); --shadow-md:0 18px 40px -24px rgba(10,28,47,.3); } html{scroll-behavior:smooth} body{ font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif; color:var(--ink); line-height:1.6; background: radial-gradient(1200px 600px at 85% -10%, rgba(243,179,61,.10), transparent 60%), radial-gradient(900px 500px at -10% 20%, rgba(21,93,158,.08), transparent 55%), linear-gradient(160deg,#f8fafc 0%, #eef2f5 60%, #e9eef3 100%); -webkit-font-smoothing:antialiased; } a{color:var(--blue)} a:focus-visible,button:focus-visible{outline:3px solid #b56a00;outline-offset:5px;border-radius:8px} img{max-width:100%;display:block} .container{max-width:1280px;margin:0 auto;padding:2rem 2rem 4rem} .skip{position:absolute;left:-9999px} .skip:focus{left:1rem;top:1rem;background:#fff;padding:1rem;z-index:50;border-radius:12px;box-shadow:var(--shadow-md)}
+/* ---------- HEADER ---------- */
+.hero{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.5rem;margin-bottom:1.5rem}
+.brand{display:flex;align-items:center;gap:1rem;text-decoration:none}
+.logo-icon{
+width:56px;height:56px;display:grid;place-items:center;border-radius:22px;
+background:linear-gradient(135deg,#1f2e3a,#0f1a24);
+box-shadow:0 10px 24px -10px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.08);
+}
+.logo-icon span{font-size:28px;color:#f0b90b}
+.brand strong{
+font-size:1.9rem;font-weight:800;letter-spacing:-.02em;
+background:linear-gradient(120deg,#0f2b3b,#1e4a6e);
+background-clip:text;-webkit-background-clip:text;color:transparent;
+}
+.tagline{
+font-size:.95rem;font-weight:600;color:#2c5a7a;
+background:rgba(44,90,122,.09);padding:.55rem 1.2rem;border-radius:40px;
+border:1px solid rgba(44,90,122,.12);
+}
+
+/* ---------- NAV ---------- */
+.navigation{
+display:flex;flex-wrap:wrap;gap:.4rem 1rem;margin-bottom:2rem;
+background:rgba(255,255,255,.85);backdrop-filter:blur(12px);
+border:1px solid #dce5ed;border-radius:1.5rem;padding:.6rem 1rem;
+box-shadow:0 8px 24px -18px #142c3b;align-items:center;
+}
+.navigation a{
+font-weight:600;padding:.55rem .95rem;text-decoration:none;border-radius:1rem;
+color:#1c4e70;transition:background .2s,color .2s;font-size:.95rem;
+}
+.navigation a:hover{background:#edf3f8}
+.navigation [aria-current=page]{background:#142c3b;color:#fff}
+
+/* ---------- BREADCRUMBS ---------- */
+.breadcrumbs{margin:0 0 1rem;font-size:.9rem;color:#466479}
+.breadcrumbs a{text-decoration:none;font-weight:600}
+
+/* ---------- EL KHITAM ---------- */
+:root {
+  --forest: #0c3027;
+  --forest-deep: #071d17;
+  --cream: #fcf8ec;
+  --gold-light: #efd392;
+}
+body { background: linear-gradient(160deg, #fcfaf2, #edf2eb 65%, #e6eee7); }
+a { color: #225e48; }
+.breadcrumbs, .breadcrumbs a { color: #365a4d; }
+.navigation [aria-current=page] { background: var(--forest); }
+
+.hero-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+  min-height: 500px;
+  padding: clamp(2rem, 6vw, 5rem);
+  border: 1px solid #47654d;
+  border-radius: clamp(1.5rem, 4vw, 3rem);
+  color: var(--cream);
+  background: radial-gradient(ellipse at 82% 50%, #265b46, transparent 56%),
+    linear-gradient(125deg, var(--forest-deep), var(--forest));
+  box-shadow: var(--shadow-lg);
+}
+.eyebrow {
+  display: block;
+  margin-bottom: .85rem;
+  color: var(--gold-light);
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.intro-title {
+  color: var(--cream);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(3.2rem, 8vw, 6.6rem);
+  font-weight: 400;
+  line-height: .96;
+  letter-spacing: -.05em;
+  margin-bottom: 1.4rem;
+}
+.intro-text {
+  color: #e2ebe2;
+  max-width: 42ch;
+  font-size: clamp(1rem, 1.6vw, 1.15rem);
+  margin-bottom: 1.4rem;
+}
+.app-commitment {
+  margin-bottom: .9rem;
+  color: var(--gold-light);
+  font-weight: 650;
+}
+.cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.4rem; }
+.play-badge {
+  display: block;
+  width: min(216px, 100%);
+  border-radius: 12px;
+  transition: transform .2s ease;
+}
+.play-badge img { width: 100%; height: auto; }
+.play-badge:hover { transform: translateY(-3px); }
+.preview-link { color: var(--gold-light); font-weight: 650; text-underline-offset: .25em; }
+.hero-split a:focus-visible { outline-color: var(--gold-light); }
+
+.hero-art {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  justify-self: center;
+  width: min(100%, 340px);
+  aspect-ratio: 1;
+}
+.hero-art::before,
+.hero-art::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  border: 1px solid rgba(239, 211, 146, .45);
+  border-radius: 50% 50% 20% 20%;
+  inset: 0 0 0;
+}
+.hero-art::after {
+  inset: 12px;
+  border-color: rgba(239, 211, 146, .2);
+  background: radial-gradient(ellipse at 50% 65%, rgba(245, 208, 123, .16), transparent 70%);
+}
+.app-icon {
+  width: 68%;
+  height: auto;
+  filter: drop-shadow(0 20px 24px rgba(0, 0, 0, .4));
+}
+
+.gallery { margin: clamp(2.5rem, 6vw, 5rem) 0 0; }
+.section-title {
+  color: var(--forest);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.9rem, 4.5vw, 3.2rem);
+  font-weight: 400;
+  line-height: 1.15;
+  margin-bottom: 1.4rem;
+}
+.screenshot-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 3vw, 2rem);
+}
+.screenshot-grid figure {
+  min-width: 0;
+  padding: clamp(.7rem, 2vw, 1.35rem);
+  border: 1px solid #d5e0d4;
+  border-radius: 1.6rem;
+  background: #f9fbf5;
+  box-shadow: var(--shadow-md);
+}
+.screenshot-grid a {
+  display: block;
+  width: min(100%, 260px);
+  margin: 0 auto;
+  padding: 5px;
+  border-radius: 1.25rem;
+  background: var(--forest-deep);
+  transition: transform .2s ease;
+}
+.screenshot-grid a:hover { transform: translateY(-4px); }
+.screenshot-grid img { width: 100%; height: auto; border-radius: .95rem; }
+.screenshot-grid figcaption {
+  margin-top: .9rem;
+  color: var(--forest);
+  font-weight: 650;
+  text-align: center;
+}
+.section-intro {
+  max-width: 68ch;
+  margin-bottom: 1.5rem;
+  color: #365a4d;
+}
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  gap: clamp(1rem, 3vw, 1.5rem);
+}
+.feature-grid article, .privacy-panel {
+  padding: clamp(1.2rem, 3vw, 1.8rem);
+  border: 1px solid #d5e0d4;
+  border-radius: 1.6rem;
+  background: #f9fbf5;
+}
+.feature-grid h3 {
+  margin-bottom: .55rem;
+  color: var(--forest);
+  font-size: 1.15rem;
+}
+.feature-grid h3::before {
+  content: '';
+  display: block;
+  width: 2rem;
+  height: 3px;
+  margin-bottom: .85rem;
+  border-radius: 3px;
+  background: #b28a38;
+}
+.feature-grid p, .privacy-panel p { color: #365a4d; }
+.privacy-panel {
+  margin-top: clamp(2.5rem, 6vw, 5rem);
+  background: #f8f2e3;
+  border-color: #e4d7b6;
+}
+.privacy-panel p { max-width: 75ch; }
+.privacy-panel p + p { margin-top: .8rem; }
+.privacy-panel a { text-underline-offset: .2em; }
+.footer {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid #d5e0d4;
+  color: #365a4d;
+  font-size: .85rem;
+  text-align: center;
+}
+.small-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .6rem 1.6rem;
+  margin-bottom: 1rem;
+}
+.small-links a { font-weight: 600; text-decoration: none; }
+.small-links a:hover { text-decoration: underline; }
+
+@media (max-width: 780px) {
+  .container { padding: 1.4rem; }
+  .hero-split { grid-template-columns: 1fr; min-height: 0; gap: 1.6rem; }
+  .hero-art { grid-row: 1; width: min(100%, 185px); }
+  .screenshot-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); }
+}
+@media (max-width: 480px) {
+  .container { padding: 1rem; }
+  .hero-split { padding: 1.4rem; }
+  .navigation { gap: .2rem; padding: .5rem; }
+  .navigation a { padding: .45rem .6rem; font-size: .85rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="container">
+  <header class="hero"> <a class="brand" href="../index.html" aria-label="MCH SOFTS — Accueil"> <span class="logo-icon" aria-hidden="true"><span>⚡</span></span> <strong>MCH SOFTS</strong> </a> <p class="tagline">Des outils pour votre quotidien</p> </header> <nav class="navigation" aria-label="Navigation principale"> <a href="../index.html">Accueil</a> <a href="../windows/index.html">Logiciels Windows</a> <a href="index.html" aria-current="page">Applications Android</a> <a href="../extensions/index.html">Extensions Chrome</a> <a href="../Support.html">Assistance</a> </nav>
+  <main id="contenu">
+    <p class="breadcrumbs"><a href="../index.html">Accueil</a> / <a href="index.html">Applications Android</a> / El Khitam</p>
+    <section class="hero-split" aria-labelledby="titre">
+      <div class="hero-copy">
+        <span class="eyebrow">Application Android</span>
+        <h1 class="intro-title" id="titre">El Khitam</h1>
+        <p class="intro-text">Votre compagnon pour le Coran et la prière. Lisez le Coran, écoutez les récitations et retrouvez vos horaires de prière au fil de la journée.</p>
+        <p class="app-commitment">100 % gratuit · Sans publicité · Sans compte</p>
+        <div class="cta-row">
+          <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.mchsofts.elkhitam">
+            <img src="../assets/images/elkhitam-google-play.png" alt="Télécharger El Khitam sur Google Play" width="646" height="250">
+          </a>
+          <a class="preview-link" href="#captures">Voir les captures d’écran</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img class="app-icon" src="../assets/images/elkhitam-icon.png" alt="Icône d’El Khitam" width="512" height="512" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="gallery" aria-labelledby="titre-fonctions">
+      <h2 class="section-title" id="titre-fonctions">Le Coran et la prière au quotidien</h2>
+      <p class="section-intro">El Khitam réunit la lecture, les récitations et les horaires de prière dans une interface claire. Retrouvez vos passages, votre progression et les outils de mémorisation depuis le même écran d’accueil.</p>
+      <div class="feature-grid">
+        <article>
+          <h3>Lire le Saint Coran</h3>
+          <p>Parcourez les sourates et les versets dans un écran dédié à la lecture. Accédez directement à un verset, ouvrez la traduction ou ajoutez un signet pour retrouver un passage.</p>
+        </article>
+        <article>
+          <h3>Écouter les récitations</h3>
+          <p>Lancez une récitation et suivez les versets à l’écran. Vous pouvez aussi télécharger les fichiers audio disponibles pour les écouter plus tard.</p>
+        </article>
+        <article>
+          <h3>Consulter les horaires de prière</h3>
+          <p>Retrouvez les horaires de Fajr, Dhuhr, Asr, Maghrib et Isha selon votre localisation. L’accueil indique la prochaine prière et donne accès au calendrier.</p>
+        </article>
+        <article>
+          <h3>Retrouver une sourate ou un verset</h3>
+          <p>Utilisez la recherche pour retrouver un passage précis. Dans la liste des sourates, filtrez les sourates mecquoises ou médinoises pour repérer plus facilement celle que vous cherchez.</p>
+        </article>
+        <article>
+          <h3>Reprendre sa lecture</h3>
+          <p>Suivez votre progression et reprenez au dernier verset lu depuis l’accueil. Les signets vous permettent de garder sous la main les passages auxquels vous souhaitez revenir.</p>
+        </article>
+        <article>
+          <h3>Mémoriser, réviser et organiser sa khatma</h3>
+          <p>Accédez aux outils de mémorisation et de révision. Planifiez votre khatma pour répartir la lecture du Coran et avancer à votre rythme.</p>
+        </article>
+      </div>
+    </section>
+    <section class="gallery" id="captures" aria-labelledby="titre-captures">
+      <h2 class="section-title" id="titre-captures">Captures d’écran</h2>
+      <div class="screenshot-grid">
+        <figure>
+          <a href="../assets/images/elkhitam-accueil.png" aria-label="Agrandir la capture de l’accueil">
+            <img src="../assets/images/elkhitam-accueil.png" alt="Écran d’accueil avec la reprise de lecture, les horaires de prière et l’accès à la khatma." width="720" height="1280" loading="lazy">
+          </a>
+          <figcaption>Accueil et raccourcis</figcaption>
+        </figure>
+        <figure>
+          <a href="../assets/images/elkhitam-sourates.png" aria-label="Agrandir la capture de la liste des sourates">
+            <img src="../assets/images/elkhitam-sourates.png" alt="Liste des sourates avec une barre de recherche et des filtres pour les sourates médinoises et mecquoises." width="720" height="1280" loading="lazy">
+          </a>
+          <figcaption>Recherche et liste des sourates</figcaption>
+        </figure>
+        <figure>
+          <a href="../assets/images/elkhitam-lecture.png" aria-label="Agrandir la capture de l’écran de lecture">
+            <img src="../assets/images/elkhitam-lecture.png" alt="Lecture de la sourate Al-Faatiha en arabe avec les commandes audio, de traduction et de signet." width="720" height="1280" loading="lazy">
+          </a>
+          <figcaption>Lecture de la sourate Al-Faatiha</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="privacy-panel" aria-labelledby="titre-confidentialite">
+      <h2 class="section-title" id="titre-confidentialite">Gratuit et sans publicité</h2>
+      <p>El Khitam est offert par vocation, pour faciliter l’accès au Coran. L’application est 100 % gratuite, sans publicité et accessible sans créer de compte.</p>
+      <p>Le développeur ne collecte aucune donnée personnelle à des fins de suivi ou de publicité. Vos signets, préférences et votre progression restent sur votre appareil. Les services qui fournissent les horaires de prière et le contenu du Coran peuvent recevoir les données nécessaires pour répondre aux requêtes.</p>
+      <p><a href="../apps-privacy/elkhitam.html">Consulter la politique de confidentialité</a></p>
+    </section>
+  </main>
+  <footer class="footer"> <nav class="small-links" aria-label="Liens utiles"> <a href="../index.html">Accueil</a> <a href="../windows/index.html">Logiciels Windows</a> <a href="../android/index.html">Applications Android</a> <a href="../extensions/index.html">Extensions Chrome</a> <a href="../Support.html">Assistance</a> <a href="../privacy.html">Confidentialité et conditions</a> </nav> <p>© 2026 MCH SOFTS · Des outils pour votre quotidien.</p> </footer>
+</div>
+</body>
+</html>
