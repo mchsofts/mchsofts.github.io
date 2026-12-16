@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CULTIVO – Quiz de culture générale en arabe pour Android | MCH SOFTS</title>
+<meta name="description" content="Relevez le défi des 15 questions en arabe avec CULTIVO. Téléchargez gratuitement le jeu Android en APK ou explorez son code source sur GitHub.">
+<link rel="canonical" href="https://mchsofts.com/android/cultivo.html">
+<meta property="og:title" content="CULTIVO – Jusqu’où irez-vous en 15 questions ?">
+<meta property="og:description" content="Un quiz en arabe à jouer sur Android. APK et code source gratuits.">
+<meta property="og:image" content="https://mchsofts.com/assets/images/cultivo-icon.png">
+<meta property="og:url" content="https://mchsofts.com/android/cultivo.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="../assets/images/cultivo-icon.png">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#ffda74;--line:#ffffff24}
+body{margin:0;background:#060b1e;color:#f7f8ff;font:17px/1.65 "Segoe UI",system-ui,sans-serif}
+.wrap{width:min(1120px,90%);margin:auto}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:3px solid #70eeff;outline-offset:5px}
+header,footer,.row,.actions,.brand,.btn{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,footer,.row{justify-content:space-between}
+header,footer{padding:22px 0;font-size:15px}
+.brand{font-weight:900;letter-spacing:1px;font-size:19px;gap:9px}
+.brand img{width:32px}
+.stage{overflow:hidden;border-block:1px solid var(--line);background:radial-gradient(ellipse at 77% 85%,#54259766,transparent 37%),radial-gradient(ellipse at 72% 25%,#124aa577,transparent 45%),linear-gradient(115deg,#090f27,#091334)}
+.hero{display:grid;grid-template-columns:1.07fr 1fr;align-items:center;gap:5%;padding:64px 0}
+.identity{display:flex;align-items:center;gap:18px}
+.identity img{width:100px;filter:drop-shadow(0 6px 16px #0006)}
+small,.tag{color:var(--gold);font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:750}
+h1,h2,p{margin:0}
+h1{font-size:clamp(38px,5vw,64px);letter-spacing:-.045em;line-height:1.08;font-weight:900}
+h2{font-size:clamp(29px,3.2vw,44px);line-height:1.15;letter-spacing:-.035em;margin:12px 0 18px}
+.hero h2{margin-top:30px}
+em{font-style:normal;color:var(--gold)}
+p,footer{color:#bdc9e6}
+.actions{margin:30px 0 14px}
+.btn{justify-content:center;gap:10px;padding:14px 20px;font-size:16px;border:1px solid #849ac8;border-radius:13px;font-weight:700;background:#162342}
+.primary{color:#221504;background:linear-gradient(#ffe69b,#ffb832);border-color:#ffe8a6;box-shadow:0 6px 30px #ffc34224}
+.btn:hover{filter:brightness(1.13)}
+.primary:hover{color:#221504}
+svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.note{font-size:14px}
+.art{position:relative;aspect-ratio:1/1.08;isolation:isolate}
+.art:before{content:"";position:absolute;inset:0;border-radius:50%;border:1px solid #8ccaff38;box-shadow:0 0 80px #004cff3b,inset 0 0 90px #257fff30}
+.phone{position:absolute;width:58%;left:5%;top:5%;border:5px solid #080b19;outline:1px solid #aebede;border-radius:9% / 5.5%;box-shadow:0 24px 44px #010416af;transform:rotate(-6deg);overflow:hidden;aspect-ratio:720/1166}
+.phone+ .phone{left:44%;top:10%;transform:rotate(7deg);z-index:-1;width:54%}
+img{display:block;width:100%}
+.gallery{padding:64px 0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:30px}
+.shot{font-weight:650}
+.shot img{border-radius:18px;border:1px solid #ffffff36;aspect-ratio:720/1166;object-fit:cover;object-position:top;margin-bottom:12px}
+.shot:hover img{border-color:var(--gold)}
+.row{background:linear-gradient(120deg,#132754,#111936);border:1px solid #364b77;border-radius:24px;padding:clamp(22px,4vw,48px);gap:26px;margin-bottom:55px}
+.row div{max-width:640px}
+.row h2{font-size:32px}
+.row strong{color:white}
+footer{border-top:1px solid var(--line)}
+dialog{background:#0b1533;border:1px solid #566e9c;padding:0;border-radius:15px;max-width:94vw;max-height:96dvh}
+dialog::backdrop{background:#010412ed}
+dialog img{width:auto;max-width:92vw;max-height:84dvh;margin:auto}
+button{color:white;background:none;border:0;cursor:pointer;font:inherit;padding:9px 16px}
+dialog div{display:flex;justify-content:space-between;align-items:center}
+@media(max-width:850px){
+.hero{grid-template-columns:1fr;gap:35px;padding:40px 0;text-align:center}
+.identity,.actions{justify-content:center}
+.identity img{width:78px}
+.art{width:min(90%,430px);margin:auto}
+.grid{grid-template-columns:repeat(2,1fr);gap:22px 12px}
+.gallery{padding:40px 0}
+}
+@media(max-width:520px){
+.btn{width:100%}
+.brand{font-size:15px;gap:5px}
+.brand img{width:25px}
+header,.shot{font-size:14px}
+.identity{gap:10px}
+small{font-size:10px;letter-spacing:1px}
+body{font-size:16px}
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+<a class="brand" href="../index.html"><img src="../assets/favicon.svg" alt="">MCH SOFTS</a>
+<a href="index.html">← Jeux et applis Android</a>
+</header>
+<main>
+<section class="stage">
+<div class="wrap hero">
+<div>
+<div class="identity"><img src="../assets/images/cultivo-icon.png" alt=""><div><small>Quiz en arabe · Android</small><h1>CULTIVO</h1></div></div>
+<h2>Saurez-vous répondre aux <em>15 questions</em> ?</h2>
+<p>En quelle année a eu lieu la première Coupe d’Afrique des nations ? Quatre réponses s’affichent, le chrono tourne… À vous de jouer ! En cas de doute, éliminez deux réponses ou demandez l’avis du public.</p>
+<div class="actions">
+<a class="btn primary" href="https://github.com/mchsofts/downloads/releases/download/v1.0/cultivo-1.0.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Télécharger l’APK</a>
+<a class="btn" href="#source"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg>Code source</a>
+</div>
+<p class="note">Gratuit · Android 7.0 ou supérieur · Contient des annonces</p>
+</div>
+<div class="art" aria-hidden="true"><div class="phone"><img src="../assets/images/cultivo-quiz.png" alt=""></div><div class="phone"><img src="../assets/images/cultivo-home.png" alt=""></div></div>
+</div>
+</section>
+<section class="wrap gallery">
+<span class="tag">Aperçu du jeu</span>
+<h2>Une manche, puis une revanche</h2>
+<p>Une erreur met fin à la manche. Découvrez la bonne réponse, consultez votre taux de réussite et tentez de battre votre record.</p>
+<div class="grid">
+<a class="shot" href="../assets/images/cultivo-home.png"><img loading="lazy" src="../assets/images/cultivo-home.png" alt="Agrandir la capture"> Accueil</a>
+<a class="shot" href="../assets/images/cultivo-quiz.png"><img loading="lazy" src="../assets/images/cultivo-quiz.png" alt="Agrandir la capture"> Question chronométrée</a>
+<a class="shot" href="../assets/images/cultivo-result.png"><img loading="lazy" src="../assets/images/cultivo-result.png" alt="Agrandir la capture"> Fin de manche</a>
+<a class="shot" href="../assets/images/cultivo-stats.png"><img loading="lazy" src="../assets/images/cultivo-stats.png" alt="Agrandir la capture"> Statistiques</a>
+</div>
+</section>
+<section class="wrap row" id="source">
+<div><span class="tag">Pour les développeurs</span>
+<h2>Explorez le code de CULTIVO</h2>
+<p>Découvrez comment le jeu gère le chronomètre, les jokers et les scores. Le code source est disponible gratuitement sur GitHub. <strong>Vous devez conserver dans le jeu les crédits et les mentions de droits d’auteur d’origine.</strong></p></div>
+<a class="btn" href="https://github.com/mchsofts/mchsofts-open-source/tree/main/CULTIVO">Voir le code sur GitHub ↗</a>
+</section>
+</main>
+<footer class="wrap"><a href="../index.html">© MCH SOFTS</a><a href="../Support.html">Assistance</a></footer>
+<dialog aria-label="Captures du jeu">
+<div><button aria-label="Précédente">←</button><span aria-live="polite"></span><button aria-label="Suivante">→</button><button aria-label="Fermer">✕</button></div>
+<img alt="">
+</dialog>
+<script>
+const shots = [...document.querySelectorAll('.shot')];
+const modal = document.querySelector('dialog');
+const [prev,next,closeButton] = modal.querySelectorAll('button');
+let current = 0;
+function show(index) {
+  current = (index + shots.length) % shots.length;
+  const shot = shots[current];
+  modal.querySelector('img').src = shot.href;
+  modal.querySelector('img').alt = shot.textContent.trim();
+  modal.querySelector('span').textContent = (current+1) + ' / ' + shots.length;
+}
+if (modal.showModal) shots.forEach((shot,index) => shot.onclick = event => {
+  if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+  event.preventDefault();
+  show(index);
+  modal.showModal();
+});
+prev.onclick = () => show(current-1);
+next.onclick = () => show(current+1);
+closeButton.onclick = () => modal.close();
+modal.onkeydown = event => {
+  if (event.key === 'ArrowLeft') prev.click();
+  if (event.key === 'ArrowRight') next.click();
+};
+</script>
+</body>
+</html>
